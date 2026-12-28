@@ -1,0 +1,18 @@
+# Rust
+rust/target/
+
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.egg-info/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

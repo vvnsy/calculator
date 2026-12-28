@@ -1,0 +1,4 @@
+# Для запуска из исходников зависимости не нужны — только стандартная библиотека.
+# Для сборки .exe нужен PyInstaller:
+#   python -m pip install -r requirements.txt
+pyinstaller>=6.0
