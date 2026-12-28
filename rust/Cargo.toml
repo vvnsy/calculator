@@ -3,6 +3,7 @@ name = "calculator-rust"
 version = "1.0.0"
 edition = "2021"
 description = "Calculator Rust - a Rust recreation of the Tkinter calculator"
+license = "MIT"
 
 [[bin]]
 name = "calculator-rust"

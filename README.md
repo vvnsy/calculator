@@ -33,6 +33,9 @@
 
 ```text
 .
+├── .github/
+│   └── workflows/
+│       └── ci.yml               # CI: тесты и сборка обеих версий
 ├── python/
 │   ├── calculator.py            # вычислительный движок и консольный режим
 │   ├── gui.py                   # GUI на tkinter
@@ -132,6 +135,8 @@ cargo test --locked        # тесты движка
   `rust/examples/calc_cli.exe` удобно использовать для побайтовой сверки вывода с `python/calculator.py`.
 - Перед коммитом стоит прогнать тесты обеих версий и сборку:
   `python -m unittest discover -s python/tests -v`, `cargo test --locked` (из `rust/`).
+- CI (`.github/workflows/ci.yml`, GitHub Actions, `windows-latest`) на каждый push и pull request
+  прогоняет тесты Python и Rust и собирает оба exe; workflow можно запустить вручную через `workflow_dispatch`.
 
 ## Лицензия
 
